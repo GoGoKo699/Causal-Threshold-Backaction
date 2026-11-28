@@ -61,7 +61,7 @@ specify what follows under their own imperfect-operation assumptions.
 
 The [model](model.md) fixes a detector on all $`N`$ spins. It must answer low on
 every charge sector $`q\le a`$ and high on every sector $`q\ge a+g`$, where
-$`g\ge1`$ and $`0\le a<a+g\le N`$. Its input family is
+$`g\ge1`$ and $`0\le a\lt a+g\le N`$. Its input family is
 
 ```math
 |\Psi\rangle
@@ -86,7 +86,7 @@ fluctuations and exhibits the growing cost. [Exact statements](entropy_law.md).
 
 ## Why the spectator constrains a wholly-low input
 
-For active charges $`q<r`$ separated by at least $`g`$, prepare the spectators
+For active charges $`q\lt r`$ separated by at least $`g`$, prepare the spectators
 with charge $`a-q`$. The two total charges become $`a`$ and $`a+r-q`$, which
 require opposite answers. The placement conditions above ensure that this
 spectator preparation exists. Nonsignalling transports the constraint on the

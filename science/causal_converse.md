@@ -107,7 +107,7 @@ C_{q+b,r+b}=C_{qr},
 
 The nonsignalling identity is stated for density operators, but extends to all operators by linearity; this justifies its use on a coherence.
 
-Suppose $`q<r`$ and $`r-q\ge g`$. Choose
+Suppose $`q\lt r`$ and $`r-q\ge g`$. Choose
 
 ```math
 b=a-q.
