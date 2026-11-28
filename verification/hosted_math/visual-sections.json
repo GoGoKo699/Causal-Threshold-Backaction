@@ -1,0 +1,14 @@
+{
+  "README.md": [
+    "An exact distributed apparatus"
+  ],
+  "science/distributed_apparatus.md": [
+    "2. Preparation and local measurement protocol",
+    "4. Exact calibration and sector preservation",
+    "7. Spacetime ordering and resource accounting"
+  ],
+  "science/entropy_law.md": [
+    "Universal theorem for an arbitrary pure input",
+    "The sharp threshold"
+  ]
+}
