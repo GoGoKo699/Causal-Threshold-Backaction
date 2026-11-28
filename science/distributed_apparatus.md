@@ -41,7 +41,7 @@ K_s=w_{(s-Q)\bmod D}
 
 The notation $`w_{(s-Q)\bmod D}`$ denotes this spectral functional calculus. It is a scalar on each entire charge sector, including its degeneracy.
 
-Since $`q+z\leq N+g-1<D`$, no physical outcome wraps around the register. The corresponding pointer states are exactly
+Since $`q+z\leq N+g-1\lt D`$, no physical outcome wraps around the register. The corresponding pointer states are exactly
 
 ```math
 |e_q\rangle=\sum_{s=0}^{D-1}w_{(s-q)\bmod D}|s\rangle
@@ -97,7 +97,7 @@ There is no feedforward between laboratories. At a later location where all clas
 s=\left(\sum_{j=1}^N r_j\right)\bmod D.
 ```
 
-The binary answer is low for $`s<a+g`$ and high for $`s\geq a+g`$.
+The binary answer is low for $`s\lt a+g`$ and high for $`s\geq a+g`$.
 
 ## 3. Derivation of the full instrument
 
@@ -262,7 +262,7 @@ More formally, relabel the complete record by $`(s,t)`$, with $`t=(r_1,\ldots,r_
 
 The extra record is independent randomness, not additional information about the input or extra system backaction.
 
-For a proper subset $`J`$ of $`\ell<N`$ laboratories, fix arbitrary values of their records. For each $`s`$, there are $`D^{N-\ell-1}`$ completions. Therefore the conditional, unnormalized global-system map is
+For a proper subset $`J`$ of $`\ell\lt N`$ laboratories, fix arbitrary values of their records. For each $`s`$, there are $`D^{N-\ell-1}`$ completions. Therefore the conditional, unnormalized global-system map is
 
 ```math
 \begin{aligned}

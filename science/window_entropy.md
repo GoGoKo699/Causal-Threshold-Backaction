@@ -158,9 +158,9 @@ Its Fourier series is
 L(\theta)=-\sum_{n=1}^{\infty}\frac{\cos(n\theta)}n.
 ```
 
-For a direct justification under integration, first replace it by $`\ln|1-r e^{i\theta}|`$ with $`0<r<1`$, integrate its absolutely convergent Fourier series, and then take $`r\uparrow1`$. The limit is valid against the bounded trigonometric polynomial $`F_g`$; the logarithmic singularities are integrable.
+For a direct justification under integration, first replace it by $`\ln|1-r e^{i\theta}|`$ with $`0\lt r<1`$, integrate its absolutely convergent Fourier series, and then take $`r\uparrow1`$. The limit is valid against the bounded trigonometric polynomial $`F_g`$; the logarithmic singularities are integrable.
 
-The Fourier support of $`F_g`$ is $`|n|<g`$. Thus
+The Fourier support of $`F_g`$ is $`|n|\lt g`$. Thus
 
 ```math
 \frac1{2\pi}\int_0^{2\pi}F_g(\theta)L(g\theta)\,d\theta=0,

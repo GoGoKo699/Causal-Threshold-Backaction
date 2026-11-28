@@ -111,7 +111,7 @@ The restriction on $`m`$ has two concrete purposes:
 - $`m\le a`$ puts the entire input family below threshold.
 - $`m\le N-a`$ leaves enough spectator spins to shift a charge comparison to the calibrated threshold.
 
-In the proof, a charge pair $`q<r`$ in $`A`$ is shifted by preparing $`B`$ with charge $`a-q`$. This charge is nonnegative and at most $`N-m`$. The shifted upper charge is $`a+r-q\le N`$.
+In the proof, a charge pair $`q\lt r`$ in $`A`$ is shifted by preparing $`B`$ with charge $`a-q`$. This charge is nonnegative and at most $`N-m`$. The shifted upper charge is $`a+r-q\le N`$.
 
 ## Inputs and the entropy cost
 

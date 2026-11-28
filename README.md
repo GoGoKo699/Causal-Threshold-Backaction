@@ -129,11 +129,30 @@ are in [worked examples](learning/WORKED_EXAMPLES.md).
 
 ## An exact distributed apparatus
 
-Prepare entangled D-level probes in advance, with $`D\ge N+g`$. Each site
-applies a local controlled phase and reads its probe in a Fourier basis.
-Classical addition of the local records in their common future gives the
-fine outcome $`s=q+Z`$, with Z uniform on 0,…,g−1. Group these outcomes into
-low and high.
+1. **Prepare and distribute the probes.** Choose
+   $`t=\lceil\log_2(N+g)\rceil`$ and $`D=2^t`$. Prepare the known uniform
+   superposition of basis labels 0 through $`g-1`$ in one `t`-qubit
+   register and apply the positive-sign quantum Fourier transform.
+   Copy its computational-basis label coherently into `N − 1` zeroed
+   registers with bitwise CNOTs. Distribute one entangled probe register
+   to each site before the system interactions.
+2. **Apply the local phase and read the probe.** At each site, for probe
+   bit $`\ell`$ numbered from zero at the least significant end, apply a
+   controlled phase of angle $`2\pi 2^\ell/D`$ between the system qubit
+   and that bit. Apply the inverse quantum Fourier transform to the
+   probe, then measure its `t` bits in the computational basis. Retain
+   the system qubit and send the probe record to the collector.
+3. **Combine the records.** In the sites' common future, sum the probe
+   integers modulo `D` to obtain `s`. Report high when $`s\ge a+g`$ and
+   low otherwise. For definite input charge `q`, the fine result is
+   $`s=q+Z`$, with `Z` uniform on 0 through $`g-1`$. For every outcome
+   possible within a definite-charge sector, the instrument preserves
+   the entire input state in that sector.
+
+Charge the preparation and distribution of `Nt` entangled probe qubits,
+`t` controlled phases and one inverse Fourier transform per site, and
+`Nt` classical readout bits. The [full resource account](science/distributed_apparatus.md#7-spacetime-ordering-and-resource-accounting)
+also tracks the initial probe entanglement.
 
 The [apparatus proof](science/distributed_apparatus.md) derives the complete Kraus
 instrument, its conditional states, and the coherence kernel

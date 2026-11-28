@@ -34,7 +34,7 @@ Write $`\Pi_q`$ for the projector onto its charge-$`q`$ sector. Fix integers
 N\ge1,\qquad g\ge1,\qquad 0\le a,\qquad a+g\le N.
 ```
 
-The displayed result is low below the lower endpoint $`a`$ and high above the upper endpoint $`a+g`$. The intermediate charges $`a<q<a+g`$ are unconstrained. This interval contains no integer charge when $`g=1`$.
+The displayed result is low below the lower endpoint $`a`$ and high above the upper endpoint $`a+g`$. The intermediate charges $`a\lt q\lt a+g`$ are unconstrained. This interval contains no integer charge when $`g=1`$.
 
 Choose an active block $`A`$ of $`m`$ qubits and a complementary block $`B`$ of $`N-m`$ qubits, with
 
@@ -744,7 +744,7 @@ Applying the transfer argument with a reference register labeling these $`M`$ st
 \overline S_{\mathrm{out}}\ge\gamma r-h_2(\varepsilon).
 ```
 
-When $`m<g`$, this choice gives $`r=0`$, $`M=1`$, and the nonnegative bound is zero. Every code charge fits in the active block, and all comparison shifts remain valid by Section 3.
+When $`m\lt g`$, this choice gives $`r=0`$, $`M=1`$, and the nonnegative bound is zero. Every code charge fits in the active block, and all comparison shifts remain valid by Section 3.
 
 ## 9. Stronger theorem for exact readout
 
@@ -776,7 +776,7 @@ Projection on the full baseline state is more restrictive than projection on its
 1-\varepsilon\le f_q\le\alpha_q\le1.
 ```
 
-For $`q<r`$ with $`r-q\ge g`$, use the same physical shift $`b=a-q`$ for both inputs. Their actual shifted outputs have opposite outcomes with probability one.
+For $`q\lt r`$ with $`r-q\ge g`$, use the same physical shift $`b=a-q`$ for both inputs. Their actual shifted outputs have opposite outcomes with probability one.
 
 Conditioning on $`|a_q\rangle`$ or $`|a_r\rangle`$ in $`A_{\mathrm{out}}`$ commutes with both the complementary unitary $`W_b`$ and the outcome measurement. Consequently, $`W_b|u_q\rangle`$ lies entirely in the low-outcome subspace and $`W_b|u_r\rangle`$ entirely in the high-outcome subspace. Their inner product vanishes. Unitarity then gives
 

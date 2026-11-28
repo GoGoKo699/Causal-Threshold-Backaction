@@ -128,7 +128,7 @@ The additive constant is $`2.2669933124\ldots`$ bits, and hence is less than $`2
 
 Suppose a conditional charge distribution is supported in an integer interval of span $`L`$, with $`0\le L\le g`$. After translation, take its charges to be $`r=0,\ldots,L`$.
 
-If $`L=0`$, every pointer is the same pure state and the entropy is zero. Assume first that $`0<L<g`$. The common intersection of all windows is
+If $`L=0`$, every pointer is the same pure state and the entropy is zero. Assume first that $`0\lt L\lt g`$. The common intersection of all windows is
 
 ```math
 \{L,\ldots,g-1\},
@@ -315,7 +315,7 @@ b(4\sqrt r)+4\sqrt r
 +h_2(\sqrt r)+C_0\sqrt r.
 ```
 
-If $`\sigma g<1`$, then $`\sigma^2=r\,\sigma g<r`$. The charge-entropy bound instead gives
+If $`\sigma g<1`$, then $`\sigma^2=r\,\sigma g\lt r`$. The charge-entropy bound instead gives
 
 ```math
 S_{\mathrm{window}}(p)
