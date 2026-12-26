@@ -187,3 +187,19 @@ The weighted Gram matrix has diagonal entries $`1/2`$ and off-diagonals
 $`c/2`$. Its eigenvalues are $`(1\pm c)/2`$. Since binary entropy increases
 up to one half, tapering lowers the cost here. The [large-system proof](../science/wide-gap.md)
 also has to control the many remaining eigenvalues for binomial input.
+
+## A detector that survives three quarters of the time
+
+Set g = 8, m = a = 128 and N = 256. Use equal weights on charges 0
+through 127. There are sixteen equal bins and four bits of bin entropy.
+A survival requirement of three quarters gives a leading term of three
+bits for the phase average. The additive bounds matter at this small size.
+
+For each full bin send its uniform vector to the same unused charge-128
+vector by a swap. A single charge has squared overlap 1/8 with its bin
+vector. Its return amplitude is 7/8 and its survival probability is
+49/64, above the requirement. Nevertheless the uniform phase-zero input
+leaves *zero* bits in the spins. Averaging the entropies over all 129
+preparation phases gives about 3.650 bits. See the
+[construction](../science/survival.md#why-a-predetermined-phase-can-fail)
+and [numerical check](../tests/test_survival.py).

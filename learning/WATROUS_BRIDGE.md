@@ -165,3 +165,20 @@ slowly. Follow the [rank estimates](../science/wide-gap.md#why-the-rest-of-the-s
 and use nonnegativity of relative entropy with the stated dyadic reference
 distribution. Check that the weighted tail costs only order $`m/g^2`$.
 The rank estimates and the finite causal constraint are project arguments.
+
+## From survival probability to a spectral bound
+
+For M27, use Chapter 2 to dilate the instrument and Chapter 3 to interpret
+a return probability as a two-outcome test. A sector state within half
+trace distance ε of its input passes the corresponding pure-state test
+with probability at least 1−ε. Now use Chapter 5 to compute entropy on
+the environment of each pure preparation. Keep the index of that
+preparation throughout.
+
+The extra step in the [survival proof](../science/survival.md) is to
+project first onto the active output, where separated charges are
+orthogonal in the complement. Only then project the spectators onto
+vacuum. This second projection can destroy orthogonality, but its norm
+is at most one. Check why the resulting sum of weighted outer products
+is bounded by twice the identity. That factor controls the additive
+error even when a bin contains many charges.

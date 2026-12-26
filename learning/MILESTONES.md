@@ -381,13 +381,15 @@ proof without multiplying errors by the number of comparisons.
 **Question.** Which improvements follow from exact calibration, and which norm
 supports an approximate-causality extension?
 
-**Target.** Interpret the stronger exact-readout coefficient and explain why
+**Target.** Group bins by parity, bound the weighted sum of projected
+pointers and explain how the phase average recovers one survival factor.
+Reconstruct the matching window and reset mixture. Explain why
 diamond distance, including references, controls the dilation comparison.
 
 **Connection.** Exact readout strengthens the entropy coefficient, while full diamond distance controls how small signalling changes the decoder.
 
 **Dependencies and role.** M12–M13, M25–M26; understand the robust theorem's
-assumption-sensitive boundaries. **Sources.** [Robustness](../science/robustness.md).
+assumption-sensitive boundaries. **Sources.** [Robustness](../science/robustness.md) and [survival law](../science/survival.md).
 
 ### M28 — Sharp cases and counterexamples to overstatement
 

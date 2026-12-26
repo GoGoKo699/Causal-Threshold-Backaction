@@ -201,6 +201,12 @@ not guarantee that this same phase has individual readout error below the
 calibration parameter. Exact readout does guarantee low for every wholly-low
 phase.
 
+When readout and nonsignalling remain exact, every positive fixed
+survival level forces a growing mean cost whenever the coarse-bin entropy
+diverges. The [survival theorem](survival.md) prices the part of the
+original amplitude that must return. A reset can erase the remaining
+entropy from the spins while leaving information outside them.
+
 Small fixed errors retain logarithmic growth at fixed $`g`$ when the stated
 coefficient is positive. The formulas do not assert a uniform noisy counterpart
 of the entire exact crossover for growing $`g`$. The error parameters control

@@ -138,3 +138,16 @@ The [finite path argument](../science/wide-gap.md) constructs a positive
 polynomial from its sampled diagonals and keeps the finite-size factor.
 A separate step converts the binomial purity loss and the spectral tail
 of a distributed detector into matching leading entropies.
+
+## Survival and retained entropy
+
+The [phase-averaged optimum](../science/survival.md) uses the common
+complementary dilation in the semicausal framework of Eggeling,
+Schlingemann and Werner. The separate uncertainty argument in
+[robustness](../science/robustness.md) uses Berta and coauthors. The
+direct bound instead pairs each physical output row with its surviving
+amplitude, controlling the spectral error by two families of orthogonal
+bin subspaces. This step yields the survival coefficient for arbitrary
+priors. The upper bound combines the distributed meter with a local
+reset. The work required to erase its external records is outside this
+comparison.
