@@ -40,6 +40,7 @@ The [physical interpretation](science/interpretation.md) connects these results.
 | How separated sites implement the full instrument | [Distributed apparatus](science/distributed_apparatus.md) |
 | The product-state law and the separate vanishing limit | [Fluctuation regimes](science/fluctuation_regimes.md) |
 | Why tapering the probe gives the optimal leading cost | [Sharp wide-gap law](science/wide-gap.md) |
+| How survival sets the fraction of coarse entropy retained | [Survival law](science/survival.md) |
 | General instruments, preparation phases, and approximate causality | [Robustness](science/robustness.md) |
 | Exact proof dependencies and the physical meaning of the results | [Proof map](science/proof_map.md) and [interpretation](science/interpretation.md) |
 | Established ingredients and close antecedents | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
@@ -90,7 +91,7 @@ at the fixed ambient parameters. Then
 ```
 
 The [theorem](science/entropy_law.md) gives the sharper upper correction
-$`\log_2(2-1/g)+C_g<2.219898`$, with
+$`\log_2(2-1/g)+C_g\lt 2.219898`$, with
 $`C_g=2(1+\ln g-\sum_{j=1}^{g}1/j)/\ln2`$. One and the same window apparatus
 satisfies the upper bound for every p and every choice of the internal sector
 states. At g=1 the cost is exactly H(Q) for this active-input family with vacuum
@@ -187,24 +188,26 @@ the finer information responsible for the retained-system entropy.
 
 ## Robustness and scope
 
-The [robust theorem](science/robustness.md) permits general instruments with
-calibration error η and survival loss ε. It proves entropy lower bounds
-averaged over a specified family of coherent preparation phases, without an
-ambient $`2^N`$ continuity penalty. With exact readout and exact nonsignalling,
-the uniform Fourier family on M equally weighted charges
-$`0,g,\ldots,g(M-1)`$, with $`g(M-1)\le m`$, obeys
+What if the spins sometimes fail their survival test? Keep exact threshold
+calibration and exact one-way nonsignalling. Require each selected
+definite-charge input to return with probability at least $`s`$. For any
+charge prior, the [survival law](science/survival.md) gives
 
 ```math
-\overline S_{\rm out}\ge(1-2\varepsilon)\log_2M-b_\varepsilon,
-\qquad
-b_\varepsilon=h_2(\varepsilon)
- -(1-\varepsilon)\log_2(1-\varepsilon).
+\inf_{\mathcal E}\overline S_{\mathrm{out}}
+=s H(\lfloor Q_{\mathrm{in}}/g\rfloor)+O(1).
 ```
 
-Approximate causality is controlled in full diamond norm. The proof retains
-the distinction between phase averages and individual phases, and between
-calibration error and state disturbance. The exact arbitrary-prior theorem
-is not asserted unchanged under errors.
+The average is over known Fourier preparation phases. The additive error
+is bounded by 3.220 bits for every gap, prior and survival probability.
+A detector can attain this precision by using the window with probability
+$`s`$ and otherwise measuring local occupations and resetting the spins.
+A [bin rotation](science/survival.md#why-a-predetermined-phase-can-fail)
+can defeat a bound on a single phase under the selected survival tests.
+
+For calibration errors and approximate causality the
+[general bounds](science/robustness.md) have separate coefficients.
+Causality errors use the full diamond norm including a reference.
 
 The result depends on ordered threshold calibration, sector preservation,
 and pure input. A parity measurement can have at most one bit of pure-input

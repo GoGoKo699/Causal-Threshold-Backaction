@@ -44,6 +44,7 @@ baseline-state survival, not from an approximate scalar-Kraus assertion.
 | Serial information accounting | Converts decoder performance into pointer entropy | [Ordered encodings](robustness.md#5-ordered-quantum-encodings-with-an-arbitrary-prior) and [residue classes](robustness.md#6-pointer-entropy-from-residue-classes) |
 | Fourier-family entropy transfer | Converts pointer entropy into average retained-system entropy without an ambient-dimension penalty | [Robustness §7](robustness.md#7-transferring-pointer-entropy-to-actual-output-entropy) |
 | Exact-readout compression bound | Improves the coefficient when readout and nonsignalling are exact | [Robustness §9](robustness.md#9-stronger-theorem-for-exact-readout) |
+| Weighted bin projectors and a spectral inequality | Prices survival once and matches the window and reset mixture | [Survival law](survival.md) |
 | Continuity of Stinespring dilation | Extends decoder control to a full-diamond causality defect | [Robustness §10](robustness.md#10-approximate-causality-in-full-diamond-norm) |
 
 The comparison decoders are alternative measurements used in an information

@@ -33,6 +33,11 @@ Author and contact: Ruge Lin, gogoko699@gmail.com
 - [Fluctuation regimes](science/fluctuation_regimes.md): binomial lower and
   variance upper bounds, the uniform logarithmic envelope, common-core pinching,
   and the separate broad-resolution limit including integer rounding.
+- [Survival law](science/survival.md) proves the uniform additive bound
+  for arbitrary priors under exact readout and exact one-way nonsignalling.
+  The phase mean costs survival probability times coarse-bin entropy.
+  The final example explains the failure for a predetermined phase.
+
 - [Robustness](science/robustness.md): selected baseline survival for general
   instruments, semicausal intertwiners, noisy ordered decoders, arbitrary-prior
   information bounds, phase-average entropy transfer, the exact-readout

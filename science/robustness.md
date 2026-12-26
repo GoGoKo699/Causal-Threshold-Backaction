@@ -4,6 +4,11 @@ This chapter proves entropy bounds for a general quantum instrument with imperfe
 
 The entropy conclusion concerns a finite ensemble of specified pure inputs with different preparation phases. Its mean output entropy is bounded below, so at least one phase attains the bound. At nonzero calibration error, the phase with large entropy is not automatically a phase with small readout error. Section 11 states the available readout guarantees precisely.
 
+When calibration and causality are exact, the
+[survival law](survival.md) gives a matching optimum to additive constants
+for any prior and gap. It uses the orthogonality in Section 9 directly.
+The bounds below also treat errors that destroy that orthogonality.
+
 All logarithms and entropies are in bits. Natural logarithms appear only where explicitly written as $`\ln`$. We use
 
 ```math
@@ -900,6 +905,12 @@ For the binomial product prior, replace $`H(p)`$ by $`H_m`$. For the uniform spa
 The leading entropy coefficient is positive for $`\varepsilon<1/2`$. The formulas remain valid outside that range after taking their nonnegative cap, but then they need not provide a useful lower bound proportional to the prior entropy.
 
 Exact readout also makes the displayed result low with probability one for every member of the wholly-low Fourier family, as shown in Section 11. This stronger Gram argument requires exact nonsignalling as well as exact readout.
+
+**Comparison.** For exact readout and exact nonsignalling, take the
+larger of this lower bound and the [direct survival bound](survival.md).
+The latter has leading coefficient $`1-\varepsilon`$ on coarse-bin entropy
+and a matching construction. In the exact-preservation limit the
+[exact theorem](entropy_law.md) gives sharper additive constants.
 
 ## 10. Approximate causality in full diamond norm
 

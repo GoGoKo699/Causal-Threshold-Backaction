@@ -31,6 +31,16 @@ chosen output directory. Generated reports and interpreter caches are excluded
 from version control. The report includes the actual Python, NumPy, and SciPy
 versions so later runs retain their own environment information.
 
+## Survival checks
+
+The same unittest command runs [test_survival.py](../tests/test_survival.py).
+It forms the active bin maps explicitly, checks return probabilities
+and the phase-zero failure, and compares the entropy from a physical
+output with the spectrum on the record. A second check uses nonuniform
+priors and a complex dilation to test the weighted projector and spectral
+bounds. See the [proof](../science/survival.md) for uniformity in the
+number and width of bins.
+
 ## Scientific assertions checked
 
 The 12 test methods in [test_science.py](../tests/test_science.py) include
