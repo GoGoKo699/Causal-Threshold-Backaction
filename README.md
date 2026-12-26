@@ -41,7 +41,6 @@ The [physical interpretation](science/interpretation.md) connects these results.
 | The product-state law and the separate vanishing limit | [Fluctuation regimes](science/fluctuation_regimes.md) |
 | Why tapering the probe gives the optimal leading cost | [Sharp wide-gap law](science/wide-gap.md) |
 | How survival sets the fraction of coarse entropy retained | [Survival law](science/survival.md) |
-
 | General instruments, preparation phases, and approximate causality | [Robustness](science/robustness.md) |
 | Exact proof dependencies and the physical meaning of the results | [Proof map](science/proof_map.md) and [interpretation](science/interpretation.md) |
 | Established ingredients and close antecedents | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
