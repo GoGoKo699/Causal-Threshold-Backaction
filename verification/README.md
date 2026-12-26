@@ -163,3 +163,13 @@ The robustness tests evaluate theorem coefficients; they do not search over
 arbitrary noisy instruments. The universal exact and robust lower bounds, all
 large-size statements, and the scope of every error model are justified by
 the analytical proofs and their stated imported ingredients.
+
+## Wide-gap checks
+
+The discovery command above runs `tests/test_wide_gap.py`. It compares
+literal translations with an independent finite cosine sum, checks the
+calibrated supports, the finite path bound and the two-charge entropy,
+and constructs the four-spin counterexample including its low projector.
+For binomial inputs it compares the leading eigenvalue and spectral tails
+with explicit test subspaces. These finite tests complement the [asymptotic
+proof](../science/wide-gap.md).

@@ -1,22 +1,13 @@
 # Proof map
 
 Read the [model](model.md) for the operational class and notation, then the
-[entropy law](entropy_law.md) for the exact finite statements. The diagram organizes
-logical dependencies; the table locates the complete arguments.
+[entropy law](entropy_law.md) for the exact finite statements. Both routes assume the pure active input
+with vacuum spectators and the feasible cut in the model. Read each column
+from the lower bound to the matching distributed construction. The sharp
+product limit on the right requires a gap that grows faster than the
+fluctuations and slower than the active spin count.
 
-```mermaid
-flowchart TD
-  P["Sector preservation"] --> K["Scalar Kraus operators"]
-  N["Calibration and causality"] --> O["Separated pointers"]
-  K --> O
-  O --> L["Entropy converse"]
-  W["Translated windows"] --> A["Distributed instrument"]
-  W --> U["Uniform entropy bound"]
-  L --> T["Optimal coarse-charge law"]
-  U --> T
-  A --> T
-  T --> C["Product-state consequence"]
-```
+![The coarse-charge and sharp wide-gap proof routes](../assets/proof_map.svg)
 
 ## Exact theorem
 
@@ -32,6 +23,7 @@ flowchart TD
 | Entropy of bin mixtures | The upper bound H(J)+log₂(2−1/g)+Cg | [Universal upper bound](window_entropy.md#3-completion-of-the-universal-upper-bound) |
 | Residue classes and binomial entropy | The product-state lower bound H(Bin(m,1/2))−log₂g | [Fluctuation regimes §1.1](fluctuation_regimes.md#11-an-elementary-entropy-lower-bound) |
 | Discrete variance entropy bound | The explicit product-state upper bound and uniform logarithmic envelope | [Fluctuation regimes §1.2](fluctuation_regimes.md#12-a-uniform-upper-bound-from-the-variance) |
+| Finite Toeplitz bound and translated sine probes | Matching leading product cost for $`\sqrt m\ll g\ll m`$ | [Wide-gap law](wide-gap.md) |
 | Common-core pinching and concentration | Vanishing window entropy when the gap dominates the charge fluctuations | [Common core](fluctuation_regimes.md#2-a-common-core-bound-for-nearby-windows) and [centered bins](fluctuation_regimes.md#3-centered-bins-and-a-uniform-vanishing-bound) |
 | Parity as a mixture of two product unitaries | A different binary calibration can have at most one bit of pure-input entropy | [Parity comparison](interpretation.md#the-parity-comparison) |
 

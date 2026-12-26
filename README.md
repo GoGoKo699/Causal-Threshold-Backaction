@@ -18,8 +18,12 @@ classical answer can be collected after the separated interactions.
 The central result identifies the **optimal entropy cost with coarse-charge
 entropy, up to universal additive constants**. A finite distributed apparatus
 attains this accuracy for every charge distribution. For a pure product input,
-the resulting scale is $`\log_2(1+\sqrt m/g)`$, where m is the number of active
+the scale up to an additive constant is $`\log_2(1+\sqrt m/g)`$, where m is the number of active
 spins and g is the threshold's charge gap.
+
+When the gap grows faster than $`\sqrt m`$ and slower than $`m`$,
+a sine-shaped probe achieves the [sharp leading term](science/wide-gap.md)
+for this product input.
 
 ## Read the science
 
@@ -35,6 +39,7 @@ The [physical interpretation](science/interpretation.md) connects these results.
 | Why one translated window nearly minimizes entropy | [Window entropy bound](science/window_entropy.md) |
 | How separated sites implement the full instrument | [Distributed apparatus](science/distributed_apparatus.md) |
 | The product-state law and the separate vanishing limit | [Fluctuation regimes](science/fluctuation_regimes.md) |
+| Why tapering the probe gives the optimal leading cost | [Sharp wide-gap law](science/wide-gap.md) |
 | General instruments, preparation phases, and approximate causality | [Robustness](science/robustness.md) |
 | Exact proof dependencies and the physical meaning of the results | [Proof map](science/proof_map.md) and [interpretation](science/interpretation.md) |
 | Established ingredients and close antecedents | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
@@ -119,6 +124,19 @@ the same feasible ambient parameters,
 
 The large-gap statement uses the [common-core and concentration proof](science/fluctuation_regimes.md);
 the additive constants alone do not imply a vanishing limit.
+
+In the more specific regime $`\sqrt m\ll g\ll m`$, set $`x=m/g^2`$.
+For every feasible choice of threshold and background,
+
+```math
+\mathsf B(m,g)\sim\frac{\pi^2}{4}\,x\log_2(1/x).
+```
+
+A shift of one charge loses overlap of order $`1/g`$ at the edges
+of a uniform window. Tapering the amplitudes reduces this loss
+to order $`1/g^2`$. A [finite coherence bound](science/wide-gap.md)
+limits what any admissible instrument can gain from further shaping.
+The figure below evaluates the original uniform window.
 
 ![Binary threshold calibration and product-state entropy](assets/threshold_entropy.svg)
 

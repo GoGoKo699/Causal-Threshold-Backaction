@@ -22,7 +22,7 @@ Specialists can go directly to the
 | Conditions and the complete task | M08–M14 | Charge uncertainty, calibration, causality, and errors define the operational claim. | [Model](../science/model.md) and [robust assumptions](../science/robustness.md) |
 | Universal necessity | M15–M17 | Background shifts force separated pointers and a coarse-charge entropy cost. | [Causal converse](../science/causal_converse.md) |
 | Attaining apparatus | M18–M22 | Finite windows and distributed readout supply a uniform upper bound matching the converse. | [Window entropy](../science/window_entropy.md), [apparatus](../science/distributed_apparatus.md), and [entropy law](../science/entropy_law.md) |
-| Product inputs and wide resolution | M23–M24 | Binomial fluctuations give the product law; concentration controls the vanishing limit. | [Fluctuation regimes](../science/fluctuation_regimes.md) |
+| Product inputs and wide resolution | M23–M24 | Binomial fluctuations give the product law; concentration gives vanishing cost and finite positivity constrains its rate. | [Fluctuation regimes](../science/fluctuation_regimes.md) and [sharp law](../science/wide-gap.md) |
 | Robust instruments | M25–M27 | Survival, noisy decoders, and phase averages extend the argument beyond exact preservation. | [Robustness](../science/robustness.md) |
 | Scope and synthesis | M28–M30 | Boundaries, prior work, and verification connect the theorem to its physical interpretation. | [Interpretation](../science/interpretation.md), [related work](../references/RELATED_WORK.md), and [verification](../verification/README.md) |
 
@@ -152,3 +152,16 @@ The [worked examples](WORKED_EXAMPLES.md) connect these statements to explicit
 states and records. [Verification](../verification/README.md) provides the
 reproducible calculations and their limits. These routes use the same
 assumptions and constants.
+
+## M24 in detail
+
+Begin with the [two-charge example](WORKED_EXAMPLES.md#two-translates-of-a-sine-probe).
+Chapter 5 treats entropy through the spectrum. Group the eigenvalues after
+the first and call their total weight $`\eta`$. The grouping identity gives
+$`h_2(\eta)+\eta H(\text{conditional tail})`$. Why might a dimension
+bound on the second term spoil the leading constant? Even
+$`\eta\log_2 m`$ can dwarf $`\eta\log_2(1/\eta)`$ if the leakage falls
+slowly. Follow the [rank estimates](../science/wide-gap.md#why-the-rest-of-the-spectrum-stays-inexpensive)
+and use nonnegativity of relative entropy with the stated dyadic reference
+distribution. Check that the weighted tail costs only order $`m/g^2`$.
+The rank estimates and the finite causal constraint are project arguments.

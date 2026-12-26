@@ -155,3 +155,22 @@ def exact_readout_coefficients(epsilon: float) -> dict[str, float]:
         raise ValueError("epsilon must lie in [0, 1)")
     b = binary_entropy(epsilon) - (1 - epsilon) * math.log2(1 - epsilon)
     return {"coefficient": 1 - 2 * epsilon, "b_epsilon": b}
+
+def sine_pointer_matrix(number_of_charges: int, g: int) -> np.ndarray:
+    """Translated, zero-padded sine amplitudes in the fine record basis."""
+    count = positive_integer(number_of_charges, "number_of_charges")
+    g = positive_integer(g, "g")
+    z = np.arange(1, g + 1)
+    w = math.sqrt(2 / (g + 1)) * np.sin(z * (math.pi / (g + 1)))
+    result = np.zeros((count + g - 1, count))
+    for q in range(count):
+        result[q:q + g, q] = w
+    return result
+
+
+def sine_entropy(p: Sequence[float], g: int) -> float:
+    """Finite diagnostic using squared singular values of weighted columns."""
+    p = probabilities(p)
+    weighted = sine_pointer_matrix(len(p), g) * np.sqrt(p)
+    eigenvalues = np.linalg.svd(weighted, compute_uv=False) ** 2
+    return entropy(eigenvalues / eigenvalues.sum())

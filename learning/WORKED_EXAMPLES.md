@@ -175,3 +175,15 @@ phases do not change the output entropy. For general imperfect preservation,
 the robust theorem uses an average over a specified phase family. Keep the
 phase index: averaging output entropies is different from forgetting which
 pure input was prepared. See [robustness](../science/robustness.md).
+
+## Two translates of a sine probe
+
+Take $`N=6`$, $`m=a=2`$, $`g=3`$, vacuum spectators and a balanced
+superposition of active charges zero and one. The binary answer is low
+with certainty. The uniform pointer and its shift overlap by $`2/3`$.
+For the sine amplitudes $`(1/2,1/\sqrt2,1/2)`$, the two common positions
+contribute $`1/(2\sqrt2)`$ each, giving $`c=1/\sqrt2`$.
+The weighted Gram matrix has diagonal entries $`1/2`$ and off-diagonals
+$`c/2`$. Its eigenvalues are $`(1\pm c)/2`$. Since binary entropy increases
+up to one half, tapering lowers the cost here. The [large-system proof](../science/wide-gap.md)
+also has to control the many remaining eigenvalues for binomial input.

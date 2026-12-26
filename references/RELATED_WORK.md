@@ -123,3 +123,18 @@ The exact result is a universal entropy converse and a matching construction for
 The earlier physical ideas, mathematical tools, and apparatus architecture remain attributed to the sources above. A construction for one chosen instrument supplies an upper bound; the lower bound applies to every admissible instrument. These different quantifiers explain why a known causal meter or fluctuation-scale analysis does not by itself establish the entropy optimization theorem.
 
 The scope comparison above is based on the cited papers and the specific passages identified. It does not establish absence of equivalent results elsewhere. Publication metadata for Albertini–Jubb and Vidil–Edamatsu is recorded using their verified arXiv preprints; no journal assignment has been inferred.
+
+## Finite coherence and sine probes
+
+Linda J. Patton and Mihai Putinar, [*On multivariable Fejér inequalities*](https://web.math.ucsb.edu/~mputinar/fejermultivarrev.pdf),
+Theorem 1.1 and the discussion on pp. 1–2, give the classical coefficient
+bound and explain the use of Fejér–Riesz factorization. D. W. Berry and
+H. M. Wiseman, [*Optimal states and almost optimal adaptive measurements for quantum interferometry*](https://arxiv.org/abs/quant-ph/0009117),
+use sine amplitudes for interferometric phase estimation. Both the
+coefficient inequality and the sine profile have these precedents.
+
+Here the physical condition supplies only a finite positive matrix.
+The [finite path argument](../science/wide-gap.md) constructs a positive
+polynomial from its sampled diagonals and keeps the finite-size factor.
+A separate step converts the binomial purity loss and the spectral tail
+of a distributed detector into matching leading entropies.
