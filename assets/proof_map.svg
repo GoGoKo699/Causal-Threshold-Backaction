@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 544" width="720" height="544" role="img" aria-labelledby="title desc">
+<title id="title">Two routes from a causal detector to an optimal entropy bound</title>
+<desc id="desc">Preservation, calibration and causality constrain overlaps. On the left, bin parity and a uniform probe bound general pure-input costs. On the right, finite positivity and a distributed sine probe give the sharp product limit.</desc>
+<rect width="720" height="544" fill="#fff"/>
+<g fill="none" stroke="#516678" stroke-width="2">
+<path d="M180 90v29m-6 -7 6 7 6 -7"/>
+<path d="M180 200v29m-6 -7 6 7 6 -7"/>
+<path d="M180 310v29m-6 -7 6 7 6 -7"/>
+<path d="M180 420v29m-6 -7 6 7 6 -7"/>
+<path d="M540 90v29m-6 -7 6 7 6 -7"/>
+<path d="M540 200v29m-6 -7 6 7 6 -7"/>
+<path d="M540 310v29m-6 -7 6 7 6 -7"/>
+<path d="M540 420v29m-6 -7 6 7 6 -7"/>
+</g>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#132f40">
+<rect x="16" y="12" width="328" height="78" rx="8" fill="#eef2f6" stroke="#8195a5"/>
+<text x="180" y="44" font-size="16" font-weight="bold">Every charge sector is preserved</text>
+<text x="180" y="68" font-size="15">Kraus operators act as scalars</text>
+<rect x="376" y="12" width="328" height="78" rx="8" fill="#eef2f6" stroke="#8195a5"/>
+<text x="540" y="44" font-size="16" font-weight="bold">Calibration and causality</text>
+<text x="540" y="68" font-size="15">Background charges shift the test</text>
+<rect x="16" y="122" width="688" height="78" rx="8" fill="#eef2f6" stroke="#8195a5"/>
+<text x="360" y="154" font-size="16" font-weight="bold">Both conditions constrain the meter</text>
+<text x="360" y="178" font-size="15">Pointers are orthogonal at long lags and have constant overlap at each fixed lag.</text>
+<rect x="16" y="232" width="328" height="78" rx="8" fill="#e2f0ff" stroke="#5284b0"/>
+<text x="180" y="264" font-size="16" font-weight="bold">Arbitrary pure input</text>
+<text x="180" y="288" font-size="15">Bin parity bounds the entropy</text>
+<rect x="376" y="232" width="328" height="78" rx="8" fill="#dcf5ee" stroke="#359581"/>
+<text x="540" y="264" font-size="16" font-weight="bold">Broad gap on product spins</text>
+<text x="540" y="288" font-size="15">Finite path bounds limit coherence</text>
+<rect x="16" y="342" width="328" height="78" rx="8" fill="#e2f0ff" stroke="#5284b0"/>
+<text x="180" y="374" font-size="16" font-weight="bold">Uniform probe</text>
+<text x="180" y="398" font-size="15">Bound the mixture entropy</text>
+<rect x="376" y="342" width="328" height="78" rx="8" fill="#dcf5ee" stroke="#359581"/>
+<text x="540" y="374" font-size="16" font-weight="bold">Sine probe</text>
+<text x="540" y="398" font-size="15">Bound the spectral tail</text>
+<rect x="16" y="452" width="328" height="78" rx="8" fill="#e2f0ff" stroke="#5284b0"/>
+<text x="180" y="484" font-size="16" font-weight="bold">Coarse-charge entropy</text>
+<text x="180" y="508" font-size="15">Universal additive accuracy</text>
+<rect x="376" y="452" width="328" height="78" rx="8" fill="#dcf5ee" stroke="#359581"/>
+<text x="540" y="484" font-size="16" font-weight="bold">Vanishing product cost</text>
+<text x="540" y="508" font-size="15">Sharp leading coefficient</text>
+</g>
+</svg>

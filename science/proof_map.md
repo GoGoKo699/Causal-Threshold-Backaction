@@ -1,22 +1,13 @@
 # Proof map
 
 Read the [model](model.md) for the operational class and notation, then the
-[entropy law](entropy_law.md) for the exact finite statements. The diagram organizes
-logical dependencies; the table locates the complete arguments.
+[entropy law](entropy_law.md) for the exact finite statements. Both routes assume the pure active input
+with vacuum spectators and the feasible cut in the model. Read each column
+from the lower bound to the matching distributed construction. The sharp
+product limit on the right requires a gap that grows faster than the
+fluctuations and slower than the active spin count.
 
-```mermaid
-flowchart TD
-  P["Sector preservation"] --> K["Scalar Kraus operators"]
-  N["Calibration and causality"] --> O["Separated pointers"]
-  K --> O
-  O --> L["Entropy converse"]
-  W["Translated windows"] --> A["Distributed instrument"]
-  W --> U["Uniform entropy bound"]
-  L --> T["Optimal coarse-charge law"]
-  U --> T
-  A --> T
-  T --> C["Product-state consequence"]
-```
+![The coarse-charge and sharp wide-gap proof routes](../assets/proof_map.svg)
 
 ## Exact theorem
 
