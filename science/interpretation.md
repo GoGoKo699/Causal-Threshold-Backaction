@@ -227,3 +227,10 @@ depends on the input's coherent charge uncertainty and the detector's resolution
 [worked examples](../learning/WORKED_EXAMPLES.md) show this mechanism on small
 systems; the [proof map](proof_map.md) locates each step that turns it into the
 entropy law.
+
+## Beyond the rectangular window
+
+For binomial charges and $`\sqrt m\ll g\ll m`$, keeping the same local
+operations and tapering the initial probe gives a smaller entropy cost.
+The [wide-gap theorem](wide-gap.md) proves optimality to leading order,
+accounts for probe preparation and explains the finite-size correction.

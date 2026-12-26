@@ -247,7 +247,7 @@ The right-hand side is $`O(\sqrt r\log(1/r))`$ as $`r\downarrow0`$. Hence
 S_{\mathrm{window}}(p)\longrightarrow0.
 ```
 
-For the binomial product input, $`\sigma=\sqrt m/2`$. Thus its optimal admissible cost tends to zero when $`g/\sqrt m\to\infty`$. The displayed rate is an upper bound; no optimal vanishing rate is asserted.
+For the binomial product input, $`\sigma=\sqrt m/2`$. Thus its optimal admissible cost tends to zero when $`g/\sqrt m\to\infty`$. The displayed rate bounds the uniform window. When also $`g/m\to0`$, the [sharp wide-gap law](wide-gap.md) gives the optimum to leading order as $`(\pi^2/4)(m/g^2)\log_2(g^2/m)`$.
 
 The [common-core and centered-bin proof](fluctuation_regimes.md#2-a-common-core-bound-for-nearby-windows) contains the exact integer conditions and the case where $`\sqrt{\sigma g}<1`$.
 
@@ -274,4 +274,4 @@ Parity asks whether the charge is even or odd; the theorem asks whether an order
 
 The theorem assumes exact preservation, exact calibration, and exact nonsignalling. Approximate versions and their conventions are developed in [robustness](robustness.md).
 
-The result is an additive characterization of the optimal entropy for pure inputs. It does not identify a multiplicative law in the regime where the entropy tends to zero. The [causal converse](causal_converse.md), [window entropy bound](window_entropy.md), and [fluctuation analysis](fluctuation_regimes.md) give the complete exact derivations. The [apparatus](distributed_apparatus.md) supplies their physical implementation, and the [interpretation](interpretation.md) connects the results to their [literature context](../references/RELATED_WORK.md).
+The result is an additive characterization of the optimal entropy for pure inputs. The sharper vanishing equivalent above applies to the stated binomial regime only. The [causal converse](causal_converse.md), [window entropy bound](window_entropy.md), and [fluctuation analysis](fluctuation_regimes.md) give the complete exact derivations. The [apparatus](distributed_apparatus.md) supplies their physical implementation, and the [interpretation](interpretation.md) connects the results to their [literature context](../references/RELATED_WORK.md).

@@ -342,3 +342,10 @@ For the binomial product input, $`\sigma=\sqrt m/2`$. Its optimal entropy cost i
 These estimates distinguish a uniform additive entropy law from a separate
 vanishing-cost limit. The [physical interpretation](interpretation.md) relates
 them to the detector records, timing, and the parity comparison.
+
+## Beyond the rectangular window
+
+For binomial charges and $`\sqrt m\ll g\ll m`$, keeping the same local
+operations and tapering the initial probe gives a smaller entropy cost.
+The [wide-gap theorem](wide-gap.md) proves optimality to leading order,
+accounts for probe preparation and explains the finite-size correction.

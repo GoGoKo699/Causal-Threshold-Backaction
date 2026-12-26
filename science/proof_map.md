@@ -32,6 +32,7 @@ flowchart TD
 | Entropy of bin mixtures | The upper bound H(J)+log₂(2−1/g)+Cg | [Universal upper bound](window_entropy.md#3-completion-of-the-universal-upper-bound) |
 | Residue classes and binomial entropy | The product-state lower bound H(Bin(m,1/2))−log₂g | [Fluctuation regimes §1.1](fluctuation_regimes.md#11-an-elementary-entropy-lower-bound) |
 | Discrete variance entropy bound | The explicit product-state upper bound and uniform logarithmic envelope | [Fluctuation regimes §1.2](fluctuation_regimes.md#12-a-uniform-upper-bound-from-the-variance) |
+| Finite Toeplitz bound and translated sine probes | Matching leading product cost for $`\sqrt m\ll g\ll m`$ | [Wide-gap law](wide-gap.md) |
 | Common-core pinching and concentration | Vanishing window entropy when the gap dominates the charge fluctuations | [Common core](fluctuation_regimes.md#2-a-common-core-bound-for-nearby-windows) and [centered bins](fluctuation_regimes.md#3-centered-bins-and-a-uniform-vanishing-bound) |
 | Parity as a mixture of two product unitaries | A different binary calibration can have at most one bit of pure-input entropy | [Parity comparison](interpretation.md#the-parity-comparison) |
 

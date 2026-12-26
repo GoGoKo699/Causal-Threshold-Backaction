@@ -310,3 +310,10 @@ The raw classical transcript contains $`Nt`$ bits; its redundancy at fixed $`s`$
 - Keep the independent transcript randomness separate from the system entropy.
 
 Bibliographic records are in [references.bib](../references/references.bib).
+
+## Beyond the rectangular window
+
+For binomial charges and $`\sqrt m\ll g\ll m`$, keeping the same local
+operations and tapering the initial probe gives a smaller entropy cost.
+The [wide-gap theorem](wide-gap.md) proves optimality to leading order,
+accounts for probe preparation and explains the finite-size correction.

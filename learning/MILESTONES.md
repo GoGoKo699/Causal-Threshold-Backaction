@@ -339,13 +339,14 @@ consequence. **Sources.** [Theorem](../science/entropy_law.md),
 **Question.** Why does a constant-error approximation alone fail to establish
 vanishing backaction?
 
-**Target.** Explain the common-core argument and charge-concentration binning;
-distinguish a proven vanishing limit from an unproved sharp rate.
+**Target.** Explain how concentration gives vanishing cost. Derive the
+one-step sine overlap and locate both uses of scale separation in the
+sharp product result.
 
 **Connection.** A common part of nearby windows retains coherence, allowing concentration of charge to prove a limit that the additive bound cannot resolve.
 
 **Dependencies and role.** M18, M21, M23; resolve the broad-resolution endpoint
-of the physical law. **Sources.** [Broad-resolution proof](../science/fluctuation_regimes.md).
+of the physical law. **Sources.** [Broad-resolution proof](../science/fluctuation_regimes.md) and [sharp law](../science/wide-gap.md).
 
 ### M25 — Noisy threshold decoders
 

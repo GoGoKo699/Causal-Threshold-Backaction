@@ -195,6 +195,6 @@ The equality uses a purification of all unobserved degrees of freedom of the ins
 
 The exact optimal-cost theorem concerns pure inputs and exact assumptions. A mixed input already diagonal in charge can have substantial charge entropy without the instrument creating that entropy. The pure-input statement should not be applied to that situation.
 
-The universal bounds are additive in bits. Their binomial specialization determines the logarithmic cost when the charge spread exceeds the transition width. A separate estimate proves that the translated-window cost vanishes in the opposite limit; its rate is an upper bound, not a claimed optimal asymptotic equivalent.
+The universal bounds are additive in bits. Their binomial specialization determines the logarithmic cost when the charge spread exceeds the transition width. A separate estimate proves that the uniform-window cost vanishes in the opposite limit. For $`\sqrt m\ll g\ll m`$ the [sharp equivalent](wide-gap.md) follows from finite positivity and a sine window.
 
 For approximate calibration, preservation, or causality assumptions, see [robustness](robustness.md). Standard mathematical ingredients and the relationship to existing measurement results are recorded in [attribution and literature](../references/RELATED_WORK.md).
