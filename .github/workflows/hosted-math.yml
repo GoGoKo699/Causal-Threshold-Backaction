@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '3891cf20f0ddf666bae4cad7ea6dc50f04555a72'
+      CAPTURE_REVISION: '5eac05d4754f1d898d73394a514b4f9339d0cfb6'
       PROOF_PAGE: 'science/wide-gap.md'
     steps:
       - name: Check out validation helper source
