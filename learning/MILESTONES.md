@@ -445,3 +445,9 @@ content, and the dependencies to connect it to earlier milestones. Follow the
 linked proof for a step's full assumptions and derivation. The sequence ends
 with the physical synthesis in M30; the [proof map](../science/proof_map.md)
 provides the corresponding route through the complete arguments.
+
+## Apply the final milestone
+
+**Diagnose a rare tail.** Put probability 1−1/k at zero and distribute 1/k uniformly on 2ᵏ charges separated by g, starting at g. What does a spread-only test miss? The clipped pair spread is at most 2/k, but the pointers are orthogonal, so the cost is h₂(1/k)+1 bits. A complete diagnosis explains the extra bit from the conditional tail entropy.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)
