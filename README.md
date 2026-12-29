@@ -25,6 +25,12 @@ When the gap grows faster than $`\sqrt m`$ and slower than $`m`$,
 a sine-shaped probe achieves the [sharp leading term](science/wide-gap.md)
 for this product input.
 
+## When does backaction entropy vanish?
+
+For arbitrary pure inputs on the active spins and a vacuum background, [a two-term entropy law](science/extension.md) resolves costs below one bit when 2g ≤ m. One term measures the typical spread on the gap scale. The other counts the information carried by rare, distant charges. Both must vanish.
+
+[Worked exercise](learning/MILESTONES.md) · [Finite check](verification/check_extension.py)
+
 ## Read the science
 
 Start with the [model and scope](science/model.md) and the

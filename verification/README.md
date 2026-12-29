@@ -183,3 +183,7 @@ and constructs the four-spin counterexample including its low projector.
 For binomial inputs it compares the leading eigenvalue and spectral tails
 with explicit test subspaces. These finite tests complement the [asymptotic
 proof](../science/wide-gap.md).
+
+## When does backaction entropy vanish?
+
+From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.

@@ -132,3 +132,10 @@ semicausal Stinespring dilation; quantum serial encoding; phase-average entropy.
 Read [AGENTS.md](AGENTS.md) before editing. Citation metadata is in
 [CITATION.cff](CITATION.cff) and the structured bibliography. This guide maps
 reader intentions to sources; it does not guarantee indexing or peer review.
+
+## When does backaction entropy vanish?
+
+For arbitrary pure inputs on the active spins and a vacuum background, [a two-term entropy law](science/extension.md) resolves costs below one bit when 2g ≤ m. One term measures the typical spread on the gap scale. The other counts the information carried by rare, distant charges. Both must vanish.
+- Derivation and limits — science/extension.md
+- Worked exercise — learning/MILESTONES.md
+- Numerical checks — verification/check_extension.py
