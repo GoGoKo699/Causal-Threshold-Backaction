@@ -139,3 +139,8 @@ For arbitrary pure inputs on the active spins and a vacuum background, [a two-te
 - Derivation and limits — science/extension.md
 - Worked exercise — learning/MILESTONES.md
 - Numerical checks — verification/check_extension.py
+
+## Which mixed inputs pay for the measurement?
+
+- [Argument and assumptions](science/mixed-input.md) — For mixed inputs the minimum entropy increase is coarse charge coherence up to an additive constant, and it vanishes exactly when both a square-root coherence test and a separated-bin entropy test vanish.
+- [Finite example](verification/check_mixed_input.py) — Checks two lower bounds by direct diagonalization for three gaps and randomized rank-four states. It cannot establish uniform convergence.

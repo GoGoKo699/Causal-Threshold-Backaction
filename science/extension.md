@@ -68,3 +68,7 @@ This uses the entropy upper bound for mixing states with classical labels. The l
 Equal masses at g−1 and g always give H(J) = 1. Their pair cost c is 1/(2g²) and the entropy tends to zero. Conversely put mass 1−1/k at zero and split 1/k evenly across 2ᵏ positive multiples of g, increasing m and N to fit. Now c ≤ 2/k but the exact cost is h₂(1/k)+1 since all pointers are orthogonal. Even a variance diverging in units of g² can coexist with vanishing entropy if the whole tail is concentrated at just one such distant charge.
 
 The [literature guide](../references/RELATED_WORK.md) distinguishes causal-channel constraints from entropy minimization. The additional step here is a distribution-sensitive projection bound for the sine pointer. Run `python verification/check_extension.py` with NumPy to compare its finite spectrum with the two examples and check the finite-step inequality.
+
+## Which mixed inputs pay for the measurement?
+
+For mixed inputs the minimum entropy increase is coarse charge coherence up to an additive constant, and it vanishes exactly when both a square-root coherence test and a separated-bin entropy test vanish. See the [derivation and assumptions](mixed-input.md).

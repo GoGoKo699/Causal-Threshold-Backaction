@@ -451,3 +451,9 @@ provides the corresponding route through the complete arguments.
 **Diagnose a rare tail.** Put probability 1−1/k at zero and distribute 1/k uniformly on 2ᵏ charges separated by g, starting at g. What does a spread-only test miss? The clipped pair spread is at most 2/k, but the pointers are orthogonal, so the cost is h₂(1/k)+1 bits. A complete diagnosis explains the extra bit from the conditional tail entropy.
 
 [Full derivation](../science/extension.md) · [Overview](../README.md)
+
+## Which mixed inputs pay for the measurement?
+
+Compare a coherent superposition across a bin boundary with a mixture on the same two charges. Which quantity changes when their relative phase is forgotten?
+
+[Starting result](../science/extension.md) · [Solution](../science/mixed-input.md) · [Finite example](../verification/check_mixed_input.py)

@@ -259,6 +259,12 @@ The checks evaluate finite matrices and exact instrument identities. The
 universal results rest on the analytical proofs. Figure regeneration and
 reference values are documented in [verification](verification/README.md).
 
+## Which mixed inputs pay for the measurement?
+
+For mixed inputs the minimum entropy increase is coarse charge coherence up to an additive constant, and it vanishes exactly when both a square-root coherence test and a separated-bin entropy test vanish.
+
+[Proof and scope](science/mixed-input.md) · [Reproduce the calculation](verification/README.md#mixed-input)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

@@ -187,3 +187,21 @@ proof](../science/wide-gap.md).
 ## When does backaction entropy vanish?
 
 From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.
+
+## Mixed input
+
+[Proof](../science/mixed-input.md) · [Script](check_mixed_input.py)
+
+Checks two lower bounds by direct diagonalization for three gaps and randomized rank-four states. It cannot establish uniform convergence.
+
+Run with Python 3.11 or later with NumPy at the repository root, keeping assertions enabled.
+
+```bash
+python3 verification/check_mixed_input.py
+```
+
+Expected output follows.
+
+```text
+36 mixed inputs and all shifted parity tests passed
+```
