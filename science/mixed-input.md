@@ -37,7 +37,7 @@ This proves B ≥ L, and the two-outcome pinching costs at most one bit.
 For eigenvalues pᵢ of ρ and tⱼ of Cρ let Mⱼᵢ be the probability of the jth output eigenvector on the channel image of the ith input eigenvector. This matrix is doubly stochastic. In nats the gain equals the classical relative entropy between laws Mⱼᵢ pᵢ and Mⱼᵢ tⱼ. Their root affinity is Tr(√(Cρ) C(√ρ)). Jensen's inequality for minus log bounds the gain below by minus twice the log of this affinity. Cauchy–Schwarz thus bounds it below by
 
 ```math
--\ln\|C(\sqrt{\rho})\|_2^2\ge 1-\|C(\sqrt{\rho})\|_2^2\ge c/4.
+-\ln(\|C(\sqrt{\rho})\|_2^2)\ge 1-\|C(\sqrt{\rho})\|_2^2\ge c/4.
 ```
 
 This uses the square root of the input even when the eigenvectors mix charges.
